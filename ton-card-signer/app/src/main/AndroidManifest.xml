@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-feature android:name="android.hardware.nfc" android:required="false" />
+
+    <queries>
+        <package android:name="com.ton_keeper" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="tonkeeper" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="keeper" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@drawable/ic_launcher_card"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.TonCardSigner">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 使用 standard 启动模式，确保 Tonkeeper 通过 startActivityForResult(ACTION_SEND) 拉起时稳定收到 setResult -->
+        <activity
+            android:name=".SignActivity"
+            android:exported="true"
+            android:label="@string/sign_activity_title"
+            android:launchMode="standard"
+            android:theme="@style/Theme.TonCardSigner.SubPage"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter android:priority="1">
+                <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="tonsign" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".CreateWalletActivity"
+            android:exported="false"
+            android:label="@string/create_wallet_title"
+            android:theme="@style/Theme.TonCardSigner.SubPage"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ImportMnemonicActivity"
+            android:exported="false"
+            android:label="@string/import_mnemonic_title"
+            android:theme="@style/Theme.TonCardSigner.SubPage"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".OnCardKeygenActivity"
+            android:exported="false"
+            android:label="@string/oncard_keygen_title"
+            android:theme="@style/Theme.TonCardSigner.SubPage"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ChangePinActivity"
+            android:exported="false"
+            android:label="@string/change_pin_title"
+            android:theme="@style/Theme.TonCardSigner.SubPage"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>

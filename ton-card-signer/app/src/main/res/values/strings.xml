@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TonCard 签名器</string>
+    <string name="sign_activity_title">签名确认</string>
+    <string name="create_wallet_title">生成 24 词助记词</string>
+    <string name="import_mnemonic_title">导入助记词</string>
+    <string name="oncard_keygen_title">卡内直接生成</string>
+    <string name="change_pin_title">修改 PIN 码</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_modal_surface"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/qrModalTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Tonkeeper 绑定二维码"
+        android:textColor="@color/on_surface"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/qrModalSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="使用 Tonkeeper 扫描导入硬件公钥，私钥永不离开智能卡"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="13sp" />
+
+    <!-- 高对比度纯白底二维码容器 -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_code_block"
+        android:backgroundTint="#F8F9FD"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/qrModalImage"
+            android:layout_width="184dp"
+            android:layout_height="184dp"
+            android:contentDescription="Tonkeeper 绑定二维码" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/qrModalUri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_info_box"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:padding="12dp"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="11sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/qrModalModeBtn"
+        style="@style/Widget.TonCard.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="切换跨设备扫码模式" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/qrModalCloseBtn"
+        style="@style/Widget.TonCard.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="关闭" />
+</LinearLayout>

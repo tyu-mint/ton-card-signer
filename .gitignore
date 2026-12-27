@@ -1,0 +1,26 @@
+# Local personal notes, archives, and build outputs in workspace root
+/*.zip
+/*.apk
+/*.md
+!README.md
+ton-card-test/
+
+# JavaCard SDK & temporary build proxy scripts (download SDK from martinpaljak/oracle_javacard_sdks)
+ton-applet/libs-sdks/
+ton-applet/tools/
+ton-applet/build-local.sh
+ton-applet/tonwallet.cap
+ton-applet/build/
+ton-applet/.gradle/
+
+# Android local & build files
+**/local.properties
+**/.gradle/
+**/build/
+**/.idea/
+*.iml
+*.jks
+*.keystore
+*.hprof
+.DS_Store
+Thumbs.db

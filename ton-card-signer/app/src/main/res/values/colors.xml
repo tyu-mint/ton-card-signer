@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Functional Status Colors -->
+    <color name="success">#6DD58C</color>
+    <color name="on_success">#0A3818</color>
+    <color name="warning">#F5C26B</color>
+    <color name="on_warning">#3E2800</color>
+
+    <!-- Material 3 Light Palette (TonCard Signer Design System) -->
+    <color name="primary">#366385</color>
+    <color name="on_primary">#F6F9FF</color>
+    <color name="primary_container">#AAD7FE</color>
+    <color name="on_primary_container">#194B6C</color>
+    <color name="secondary">#51616F</color>
+    <color name="on_secondary">#F6F9FF</color>
+    <color name="secondary_container">#D4E4F6</color>
+    <color name="on_secondary_container">#445362</color>
+    <color name="tertiary">#5A5B85</color>
+    <color name="on_tertiary">#FBF7FF</color>
+    <color name="error">#A83836</color>
+    <color name="on_error">#FFF7F6</color>
+    <color name="error_container">#FA746F</color>
+    <color name="on_error_container">#6E0A12</color>
+
+    <color name="background">#F8F9FD</color>
+    <color name="on_background">#2D3339</color>
+    <color name="surface">#F8F9FD</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#F1F4F9</color>
+    <color name="surface_container">#EAEEF5</color>
+    <color name="surface_container_high">#E4E8EF</color>
+    <color name="surface_container_highest">#DDE3EB</color>
+    <color name="on_surface">#2D3339</color>
+    <color name="surface_variant">#DDE3EB</color>
+    <color name="on_surface_variant">#596067</color>
+    <color name="outline">#757B83</color>
+    <color name="outline_variant">#ACB3BA</color>
+    <color name="scrim">#B3000000</color>
+</resources>
